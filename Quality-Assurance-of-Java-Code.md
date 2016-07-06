@@ -1,1 +1,0 @@
-In this project we are using [JUnit](http://en.wikipedia.org/wiki/JUnit) for unit testing purposes. 
