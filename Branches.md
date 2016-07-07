@@ -15,8 +15,8 @@ Branches active which contains mains parts of the toolbox source code:
 
 **Auxiliary Branches**
 Branches whose purpose is to keep track of some specific software releases, the maven repository or the content of the webpage.
-* **mvm-repo**, **gh-pages**, **release-0.4.1**, **release-0.4.2**, **release-0.4.3**.
+* **mvm-repo**, **gh-pages**, **release-0.4.1**, **release-0.4.2**, **release-0.4.3**, **release-0.5.0**
 
 **Discarded Branches**:
 Branches which are not needed any more because they were merged with other branches. They can be eventually removed.
-* **release-0.5.0**, **PlateauModels**, **trondheimJune2016**, **flinkfordaward**, **nips2016**.
+* **PlateauModels**, **trondheimJune2016**, **flinkfordaward**, **nips2016**.
