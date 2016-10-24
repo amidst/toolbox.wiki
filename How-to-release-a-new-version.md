@@ -85,11 +85,38 @@ The first script _startNewRelease.sh_ checks your local and remote configuration
 $ ./startNewRelease.sh [version]
 ```
 
-Once the script have 
+Once the script have finished, push the new branch:
+
+```
+$ git push -u origin release-[version]
+```
 
 
 ## FinishNewRelease
 
+The second script, namely finishNewRelease.sh, will deploy the artefacts and add the tag of the new version. For that, run:
+
+```
+$ ./finishNewRelease.sh [version] -Dmaven.test.skip=true 
+```
+
+where [version] must be replaced by the number of the new version (e.g., 0.6.0). The second parameter makes the process to skip the junit tests (these will be done in travis server anyway).
+
+During the process, you will be told to **merge** the master branch with the one corresponding to the new release. Copy an paste the commands that appear (run them in another terminal at the folder toolbox).
+
+Afterwards, the deployment of the maven artefacts will start. This can take several minutes. Finally the tag corresponding to the new version will be added to the corresponding commit. 
+
 ## Add to releases list
 
+Go to https://github.com/amidst/toolbox/releases where you will find and empty entry with the tag of the new release. Update the information.
+
+
 # JavaDoc
+
+For generating the JavaDoc, run
+
+```
+mvn clean javadoc:aggregate
+```
+
+The documentation files will be placed at target/site/ in a folder called apidocs. Now rename this folder with the number of the version, so you have, for instance, target/site/0.6.0/. The upload this folder to /javadoc in the webpage server. Remember to change the HTML code in index.html and latest/index.html. These folders make possible to forward to the latest version when you open http://javadoc.amidsttoolbox.com/latest/
