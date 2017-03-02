@@ -2,7 +2,7 @@
 
 
 ## Download deployment scripts
-Download the set of deployment from here and unzip it. Then place the folder _deploy_scripts_ into the parent
+Download the deployment scripts from [here](http://files.amidsttoolbox.com/deploy_scripts.zip) and uncompress them. Then place the folder _deploy_scripts_ into the parent
 folder of the folder _toolbox_. That is, _deploy_scripts_ and toolbox must be siblings folders.
 
 
